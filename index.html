@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tappet — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0B0F14;
+      --surface: #161C24;
+      --border: #2A333D;
+      --text: #F2F5F8;
+      --muted: #8C98A4;
+      --orange: #FF6B2C;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 96px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .brand h1 { margin: 0; font-size: 28px; }
+    .brand svg { flex: none; }
+    .effective { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+    h2 {
+      font-size: 20px;
+      margin: 36px 0 8px;
+      color: var(--orange);
+    }
+    p, li { color: var(--text); }
+    strong { color: var(--text); }
+    a { color: var(--orange); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 24px 0;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <svg width="40" height="40" viewBox="0 0 1024 1024" aria-hidden="true">
+        <rect width="1024" height="1024" rx="200" fill="#0B0F14" stroke="#2A333D" stroke-width="16"/>
+        <g fill="#FF6B2C" transform="translate(41 41) scale(0.92)">
+          <rect x="482" y="170" width="60" height="430" rx="30"/>
+          <rect x="392" y="280" width="240" height="34" rx="17"/>
+          <rect x="392" y="360" width="240" height="34" rx="17"/>
+          <rect x="392" y="440" width="240" height="34" rx="17"/>
+          <path d="M 482 580 L 542 580 L 692 706 L 332 706 Z"/>
+          <rect x="302" y="706" width="420" height="64" rx="32"/>
+        </g>
+      </svg>
+      <h1>Tappet — Privacy Policy</h1>
+    </div>
+    <p class="effective">Effective date: June 5, 2026</p>
+
+    <div class="card">
+      The short version: Tappet collects only what it needs to work — your
+      email and the maintenance data you enter. No ads, no analytics, no
+      trackers, nothing sold. You can delete everything yourself at any time.
+    </div>
+
+    <h2>Data we collect</h2>
+    <p><strong>Account data.</strong> When you create an account we collect
+    your email address and a password. Passwords are handled by our
+    authentication provider (Supabase) and are never visible to us in plain
+    text.</p>
+    <p><strong>Content you create.</strong> Information you enter in the app:
+    motorcycles (year, make, model, nickname, mileage, type), maintenance
+    records (service type, date, mileage, cost, notes), and service reminder
+    settings. This data exists solely to provide the app's functionality to
+    you.</p>
+    <p><strong>Nothing else.</strong> The app contains no advertising, no
+    analytics SDKs, and no trackers. We do not collect your location,
+    contacts, photos, or device identifiers. We do not sell or share your data
+    with third parties for marketing.</p>
+
+    <h2>How your data is stored</h2>
+    <p>Your data is stored in a <a href="https://supabase.com">Supabase</a>
+    database (hosted on cloud infrastructure in the United States), protected
+    by row-level security so that each account can only access its own
+    records. Data is encrypted in transit (TLS).</p>
+
+    <h2>Notifications</h2>
+    <p>If you enable service reminders, notifications are scheduled
+    <strong>locally on your device</strong>. No notification data leaves your
+    phone, and you can turn them off at any time in the app's Settings or in
+    your device settings.</p>
+
+    <h2 id="delete">Data retention and deletion</h2>
+    <p>Your data is retained as long as your account exists.</p>
+    <p><strong>Delete your account in the app:</strong> Settings →
+    <strong>Delete Account</strong>. This permanently and immediately deletes
+    your account and all associated data (motorcycles, maintenance records,
+    reminders) from our database. This cannot be undone.</p>
+    <p><strong>Request deletion without the app:</strong> if you can no longer
+    access the app, email us at the address below from the email address
+    associated with your account and we will delete the account within 30
+    days.</p>
+
+    <h2>Children</h2>
+    <p>Tappet is not directed at children under 13, and we do not knowingly
+    collect data from them.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be posted at this URL
+    with a new effective date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or deletion requests:
+    <a href="mailto:piotrek0wilk@gmail.com">piotrek0wilk@gmail.com</a></p>
+  </main>
+</body>
+</html>
